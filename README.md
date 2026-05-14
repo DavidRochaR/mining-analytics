@@ -1,4 +1,4 @@
-# ⛏️ Narrow-Vein Mining Analytics
+# ⛏️ Mining Analytics
 
 > A Python toolkit for data-driven analysis of narrow-vein mineral deposits — orebody geometry modelling, drill trajectory optimization, ore recovery simulation, and project economics for precision mining.
 
